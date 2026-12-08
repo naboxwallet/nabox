@@ -14,12 +14,15 @@ Update content：
 [Historic Version](/android.md) 
 ______________________________________________________________________________________________________________________
 ####  iOS
-Version: V4.0.1  
+Version: V4.0.2  
 Download: [App Store](https://apps.apple.com/us/app/nabox-wallet/id6443821021)  
 Download: [TestFlight](https://testflight.apple.com/join/P3ASFT8F)
 
 Update content:   
-- Fix: Various bugs reported by the community
+- Add: Added wallet tools for token approval management, offline signing, account encryption, and two-factor authentication codes
+- Add: Expanded multi-chain offline signing for watch-only accounts
+- Optimize: Improved Safe Apps, asset discovery, spam filtering, and chat stability
+- Fix: Fixed bugs reported by the community
 
 [Historic Version](/ios.md) 
 ______________________________________________________________________________________________________________________
