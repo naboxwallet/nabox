@@ -1,12 +1,15 @@
 ![Naobx](./logo-black.svg) 
 ####  Android
-Version: 4.0.1  
+Version: 4.0.2  
 Download: [Google Play](https://play.google.com/store/apps/details?id=com.wallet.nabox)  
-Download: [Android APK ｜SHA-256: fdc90518544da47c10255e2126ff0565b73accd8f7dd257e7f323729b5472a9d ](https://files.nabox.io/android/Nabox_4.0.1-c418be5.apk)  
+Download: [Android APK ｜SHA-256: 7cb80bfbff0579586040f7472e5bf7ef8f36ea75fe741b64e18cf4262475000b ](https://files.nabox.io/android/Nabox_4.0.2-bd19c99.apk)  
 Security Tip: Please use the SHA-256 verify the APK to avoid fake App. 
 
 Update content：
-- Fix: Various bugs reported by the community
+- Add: Added wallet tools for token approval management, offline signing, account encryption, and two-factor authentication codes
+- Add: Expanded multi-chain offline signing for watch-only accounts
+- Optimize: Improved Safe Apps, asset discovery, spam filtering, and chat stability
+- Fix: Fixed bugs reported by the community
 
 [Historic Version](/android.md) 
 ______________________________________________________________________________________________________________________
