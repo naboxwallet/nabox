@@ -4,6 +4,17 @@
 
 > **Official Extension:** Verify that you are installing Nabox Wallet from the official [Chrome Web Store](https://chromewebstore.google.com/detail/nabox-wallet/nknhiehlklippafakaeklbeglecifhad) listing (Extension ID: `nknhiehlklippafakaeklbeglecifhad`).
 
+## v1.4.48
+
+- **Release Date:** 2026-11-28
+- **Download:** [Chrome Web Store](https://chromewebstore.google.com/detail/nabox-wallet/nknhiehlklippafakaeklbeglecifhad)
+
+**Changelog**
+
+- **Maintenance:** Routine stability improvements and bug fixes (Chrome Web Store build `01c74794`)
+
+---
+
 ## v1.4.46
 
 - **Release Date:** 2026-10-21

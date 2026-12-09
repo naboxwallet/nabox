@@ -296,6 +296,11 @@ def validate_readme(latest_by_platform: dict[str, ParsedRelease], errors: list[s
             elif f"`v{top.version}`" not in matching_rows[0] or f"`{top.release_date}`" not in matching_rows[0]:
                 errors.append(f"README.md: Quick Overview row out of sync for {plat} v{top.version}")
 
+            badge_prefix = {"android": "Android", "ios": "iOS", "extension": "Extension"}[plat]
+            expected_badge = f"badge/{badge_prefix}-v{top.version}-"
+            if expected_badge not in text:
+                errors.append(f"README.md: top badge out of sync for {plat} (expected {expected_badge})")
+
     if "android" in latest_by_platform:
         apk_url = next(u for label, u in latest_by_platform["android"].downloads if "APK" in label)
         apk_filename = apk_url.rsplit("/", 1)[-1]
